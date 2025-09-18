@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 2bc7eb6c9de5f604ba2d7885fc80d094
+timeCreated: 1530033914
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 121683
+  packageName: Brick Town LITE
+  packageVersion: 1.0
+  assetPath: Assets/Brick Town LITE/Prefabs/Main Camera Brick Town.prefab
+  uploadId: 257654

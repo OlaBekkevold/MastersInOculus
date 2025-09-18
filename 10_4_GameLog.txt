@@ -1,0 +1,4 @@
+Alias: 10
+Test Number: 4
+=====================================
+Task1, Level3, 42.3933, Task2, Level3, 71.83391, 11, 1, Task3, Level3, 143.1743, 8, 1, 16.65067, Task2, Level3, 11.09443, Task2, Level3, 43.6348, 12, 0, Task3, Level3, 8.298039, Task2, Level2, 35.40861, 9, 0, Task3, Level2, 5.538251, Task2, Level1, 27.53783, 6, 0, Task3, Level1

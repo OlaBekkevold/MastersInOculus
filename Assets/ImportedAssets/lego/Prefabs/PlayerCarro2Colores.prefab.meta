@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: a3678faa4dfd73b45a9cdb95098cce8d
+timeCreated: 1530033907
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 121683
+  packageName: Brick Town LITE
+  packageVersion: 1.0
+  assetPath: Assets/Brick Town LITE/Prefabs/PlayerCarro2Colores.prefab
+  uploadId: 257654
